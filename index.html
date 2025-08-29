@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0b0d" />
+  <meta name="description" content="Portfolio of Reza Respati Pramaditha — Web Designer & Developer. 10+ years crafting fast, modern, and reliable web experiences." />
+  <title>Reza Respati Pramaditha — Web Designer & Developer</title>
+
+  <!-- Font condensed mirip referensi -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <!-- Latar gelap + grain global -->
+  <div class="bg-wrap" aria-hidden="true"></div>
+  <canvas id="grain" class="grain" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="wrap">
+      <div class="meta">
+        <span>RR</span><span class="dot">•</span><span>Web Dev</span><span class="dot">•</span><span>Available</span>
+      </div>
+      <nav class="nav-min">
+        <a href="#home" data-route="#home" aria-current="page">Home</a>
+        <a href="#work" data-route="#work">Work</a>
+        <a href="#about" data-route="#about">About</a>
+        <a href="#contact" data-route="#contact">Contact</a>
+      </nav>
+      <div class="controls" aria-label="Display settings">
+        <button class="btn-ghost" id="btnTheme">Dark</button>
+        <button class="btn-ghost" id="btnDensity">Cozy</button>
+        <button class="btn-ghost" id="btnGrain">Grain On</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+    <div class="routes" id="routes">
+      <!-- HOME -->
+      <section id="home" class="route active" data-title="Home">
+        <div class="paper">
+          <!-- Hero gelap seperti referensi -->
+          <div class="hero-banner hero-dark">
+            <!-- Grain twinkle khusus hero -->
+            <canvas id="hero-grain" class="hero-grain" aria-hidden="true"></canvas>
+
+            <!-- Dua kolom: kiri (3 baris), kanan (1 baris) -->
+            <div class="hero-grid">
+              <div class="hero-col left">
+                <div class="hero-line big"  data-type="PORTFOLIO"></div>
+                <div class="hero-line mid"  data-type="UX/UI DESIGNER"></div>
+                <div class="hero-line name" data-type="REZA RESPATI P."></div>
+              </div>
+              <div class="hero-col right">
+                <div class="hero-line big"  data-type="WEBSITE"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tentang singkat -->
+          <div class="about-brief" data-reveal="up" data-spotlight>
+            <div class="avatar">
+              <div
+                class="ph"
+                style="background-image:url('/img/profile.jpg'); background-size:cover; background-position:center;"
+                role="img"
+                aria-label="Foto profil"
+              ></div>
+            </div>
+            <div class="brief-copy">
+              <h2>About me</h2>
+              <p>I design and develop performance‑first websites and products — blending clear UX, reliable engineering, and careful craft.</p>
+              <ul class="mini-spec" data-reveal-group data-reveal-stagger="80">
+                <li data-reveal="up"><span>Role</span><b>Web Designer & Developer</b></li>
+                <li data-reveal="up"><span>Experience</span><b>10+ years</b></li>
+                <li data-reveal="up"><span>Focus</span><b>Performance & Reliability</b></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Featured Projects -->
+          <section class="section">
+            <div class="section-head" data-reveal="fade">
+              <h3>Featured Projects</h3>
+              <span class="count">/ 02</span>
+            </div>
+
+            <article class="case-row card-modern" data-reveal-group data-reveal-stagger="120" data-spotlight>
+              <div class="meta" data-reveal="left">
+                <div class="title-row">
+                  <h4>CV.INARUM Printing</h4>
+                  <a class="btn-line" href="https://inarum-printing.vercel.app" target="_blank" rel="noopener">Live site</a>
+                </div>
+                <p class="desc">Custom printing storefront for Bandung — category browsing, product search, and WhatsApp ordering. Optimized for speed and conversion.</p>
+                <ul class="kv">
+                  <li><span>Role</span><b>Web Developer</b></li>
+                  <li><span>Year</span><b>2025</b></li>
+                  <li><span>Focus</span><b>UX & Performance</b></li>
+                </ul>
+              </div>
+              <div class="shot" data-reveal="right">
+                <div class="browser slim" data-spotlight>
+                  <div class="bar">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                    <span class="url">inarum-printing.vercel.app</span>
+                  </div>
+                  <div class="viewport">
+                    <img alt="Screenshot — CV.INARUM Printing" loading="lazy" decoding="async" data-blur
+                         src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Finarum-printing.vercel.app?w=1400"
+                         srcset="https://s.wordpress.com/mshots/v1/https%3A%2F%2Finarum-printing.vercel.app?w=700 700w,
+                                 https://s.wordpress.com/mshots/v1/https%3A%2F%2Finarum-printing.vercel.app?w=1000 1000w,
+                                 https://s.wordpress.com/mshots/v1/https%3A%2F%2Finarum-printing.vercel.app?w=1600 1600w"
+                         sizes="(max-width:920px) 100vw, 720px" />
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="case-row card-modern" data-reveal-group data-reveal-stagger="120" data-spotlight>
+              <div class="meta" data-reveal="left">
+                <div class="title-row">
+                  <h4>HolyCity — AI Upscale & Vectorize</h4>
+                  <a class="btn-line" href="https://projek-vector-production.up.railway.app" target="_blank" rel="noopener">Live site</a>
+                </div>
+                <p class="desc">All‑in‑one image workflow: AI upscaling and precise vector conversion — built for print, cutting, and embroidery teams.</p>
+                <ul class="kv">
+                  <li><span>Role</span><b>Web Developer</b></li>
+                  <li><span>Year</span><b>2025</b></li>
+                  <li><span>Focus</span><b>Clarity & Reliability</b></li>
+                </ul>
+              </div>
+              <div class="shot" data-reveal="right">
+                <div class="browser slim" data-spotlight>
+                  <div class="bar">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                    <span class="url">projek-vector-production.up.railway.app</span>
+                  </div>
+                  <div class="viewport">
+                    <img alt="Screenshot — HolyCity AI Vectorizer" loading="lazy" decoding="async" data-blur
+                         src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fprojek-vector-production.up.railway.app?w=1400"
+                         srcset="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fprojek-vector-production.up.railway.app?w=700 700w,
+                                 https://s.wordpress.com/mshots/v1/https%3A%2F%2Fprojek-vector-production.up.railway.app?w=1000 1000w,
+                                 https://s.wordpress.com/mshots/v1/https%3A%2F%2Fprojek-vector-production.up.railway.app?w=1600 1600w"
+                         sizes="(max-width:920px) 100vw, 720px" />
+                  </div>
+                </div>
+              </div>
+            </article>
+          </section>
+        </div>
+      </section>
+
+      <!-- WORK -->
+      <section id="work" class="route" data-title="Work">
+        <div class="paper">
+          <div class="section-head" data-reveal="fade"><h3>Work</h3><span class="count">/ Portfolio</span></div>
+
+          <div class="case-grid" data-reveal-group data-reveal-stagger="100">
+            <article class="case-card card-modern" data-reveal="up" data-spotlight>
+              <div class="browser">
+                <div class="bar">
+                  <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                  <span class="url">inarum-printing.vercel.app</span>
+                </div>
+                <div class="viewport">
+                  <img alt="CV.INARUM Printing" loading="lazy" decoding="async" data-blur
+                       src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Finarum-printing.vercel.app?w=1200" />
+                </div>
+              </div>
+              <div class="meta">
+                <h4>CV.INARUM Printing</h4>
+                <p class="desc">Storefront for custom printing. Smooth categories, search, and WhatsApp checkout.</p>
+                <div class="links">
+                  <a class="btn-line" href="https://inarum-printing.vercel.app" target="_blank" rel="noopener">Live site</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="case-card card-modern" data-reveal="up" data-spotlight>
+              <div class="browser">
+                <div class="bar">
+                  <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                  <span class="url">projek-vector-production.up.railway.app</span>
+                </div>
+                <div class="viewport">
+                  <img alt="HolyCity — AI Upscale & Vectorize" loading="lazy" decoding="async" data-blur
+                       src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fprojek-vector-production.up.railway.app?w=1200" />
+                </div>
+              </div>
+              <div class="meta">
+                <h4>HolyCity — AI Upscale & Vectorize</h4>
+                <p class="desc">AI upscaling + vectorization with production‑ready outputs.</p>
+                <div class="links">
+                  <a class="btn-line" href="https://projek-vector-production.up.railway.app" target="_blank" rel="noopener">Live site</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT (Profile text dengan typewriter untuk semua teks) -->
+      <section id="about" class="route" data-title="About">
+        <div class="paper">
+          <div class="section-head" data-reveal="fade"><h3>About</h3></div>
+
+          <div class="profile-card" data-reveal="up" data-spotlight>
+            <div class="profile-headline">
+              <h2 class="profile-title">Profile</h2>
+              <p class="profile-typer"
+                 data-type="I’m Reza Respati Pramaditha — a web designer & developer crafting fast, modern, and reliable web experiences.">
+              </p>
+            </div>
+
+            <div class="profile-copy">
+              <p>
+                Over the last decade I’ve helped teams design and ship products that feel effortless and perform brilliantly.
+                I combine clear UX, elegant interfaces, and dependable engineering to deliver results you can measure — from
+                faster load times to higher conversions.
+              </p>
+
+              <div class="profile-grid">
+                <div>
+                  <h4>What I do</h4>
+                  <ul class="bullets">
+                    <li>Interface & UX design for web products</li>
+                    <li>Front‑end engineering with performance in mind</li>
+                    <li>Design systems, tokens, and component libraries</li>
+                    <li>Prototyping and motion that serves usability</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>How I work</h4>
+                  <ul class="bullets">
+                    <li>Performance‑first, accessibility‑aware</li>
+                    <li>Clarity over cleverness, purposeful details</li>
+                    <li>Lean delivery, documented and maintainable</li>
+                    <li>Reliable communication and timely handoff</li>
+                  </ul>
+                </div>
+              </div>
+
+              <p class="profile-closing">
+                Tools I’m comfortable with: HTML/CSS/JS, Canvas, Figma, Git, and modern CI/CD. I deploy to Netlify, Vercel, or
+                Cloudflare — whichever best fits the product. Open to collaborations for SaaS, e‑commerce, and data‑rich dashboards.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT (Globe kirim sinyal ke phone) -->
+      <section id="contact" class="route" data-title="Contact">
+        <div class="paper">
+          <div class="section-head" data-reveal="fade"><h3>Contact</h3></div>
+
+          <figure class="contact-illo card-modern" data-reveal="up" data-spotlight aria-label="Rotating globe sending signal to a phone">
+            <svg viewBox="0 0 1200 420" width="100%" height="100%" role="img">
+              <style>
+                .bg { fill: var(--paper); }
+                .grid { stroke: color-mix(in srgb, var(--ink), transparent 88%); stroke-width: 1; }
+                .sphere { fill: url(#gloGrad); stroke: var(--line); }
+                .mer { stroke: color-mix(in srgb, var(--ink), transparent 70%); fill: none; stroke-width: 1.3; }
+                .card { fill: var(--paper-2); stroke: var(--line); }
+                .muted { stroke: color-mix(in srgb, var(--ink), transparent 75%); }
+                .muted-fill { fill: color-mix(in srgb, var(--ink), transparent 75%); }
+                .accent { stroke: var(--accent); }
+                .accent-fill { fill: var(--accent); }
+                .line { stroke-width: 2.4; stroke-linecap: round; }
+                .dash { stroke-dasharray: 10 14; }
+                @media (prefers-reduced-motion: no-preference){
+                  .spin { animation: spin 18s linear infinite; transform-origin: 350px 210px; }
+                  .dash { animation: dash 6s linear infinite; }
+                  .pulse { animation: pulse 3.2s ease-out infinite; transform-origin: 910px 210px; }
+                }
+                @keyframes spin { to { transform: rotate(360deg); } }
+                @keyframes dash { to { stroke-dashoffset: -420; } }
+                @keyframes pulse {
+                  0% { transform: scale(0.7); opacity: .4; }
+                  70% { transform: scale(1.25); opacity: 0; }
+                  100% { transform: scale(1.25); opacity: 0; }
+                }
+              </style>
+              <defs>
+                <radialGradient id="gloGrad" cx="35%" cy="35%">
+                  <stop offset="0%" stop-color="#ffffff"/>
+                  <stop offset="100%" stop-color="var(--paper-2)"/>
+                </radialGradient>
+              </defs>
+
+              <rect class="bg" x="0" y="0" width="1200" height="420" rx="16"/>
+              <g class="grid">
+                <line x1="120" y1="0" x2="120" y2="420"/><line x1="240" y1="0" x2="240" y2="420"/>
+                <line x1="360" y1="0" x2="360" y2="420"/><line x1="480" y1="0" x2="480" y2="420"/>
+                <line x1="600" y1="0" x2="600" y2="420"/><line x1="720" y1="0" x2="720" y2="420"/>
+                <line x1="840" y1="0" x2="840" y2="420"/><line x1="960" y1="0" x2="960" y2="420"/>
+                <line x1="0" y1="140" x2="1200" y2="140"/><line x1="0" y1="280" x2="1200" y2="280"/>
+              </g>
+              <g class="spin">
+                <circle class="sphere" cx="350" cy="210" r="110"/>
+                <ellipse class="mer" cx="350" cy="210" rx="90" ry="90"/>
+                <ellipse class="mer" cx="350" cy="210" rx="90" ry="38"/>
+                <ellipse class="mer" cx="350" cy="210" rx="90" ry="60" transform="rotate(25 350 210)"/>
+                <ellipse class="mer" cx="350" cy="210" rx="90" ry="60" transform="rotate(-25 350 210)"/>
+              </g>
+              <path class="accent line dash" d="M 470 210 C 620 180, 760 150, 900 170" fill="none"/>
+              <path class="accent line dash" d="M 470 230 C 640 240, 780 220, 910 210" fill="none"/>
+              <path class="accent line dash" d="M 470 190 C 640 150, 780 130, 900 140" fill="none"/>
+              <g>
+                <rect x="860" y="100" rx="28" ry="28" width="120" height="220"
+                      fill="#101010" stroke="color-mix(in srgb, var(--ink), transparent 65%)" stroke-width="2"/>
+                <rect x="872" y="120" rx="18" ry="18" width="96" height="180" class="card"/>
+                <rect x="904" y="110" width="32" height="6" rx="3" class="muted-fill"/>
+                <rect x="882" y="132" width="76" height="16" rx="4" class="muted-fill"/>
+                <rect x="882" y="154" width="76" height="46" rx="8" class="card"/>
+                <rect x="882" y="206" width="36" height="36" rx="6" class="card"/>
+                <rect x="922" y="206" width="36" height="36" rx="6" class="card"/>
+              </g>
+              <circle class="accent" cx="910" cy="210" r="22" fill="none" stroke-width="2"/>
+              <circle class="accent" cx="910" cy="210" r="36" fill="none" stroke-width="2" opacity=".6"/>
+              <circle class="accent" cx="910" cy="210" r="22" fill="none" stroke-width="2" class="pulse" />
+              <circle class="accent" cx="910" cy="210" r="36" fill="none" stroke-width="2" class="pulse" style="animation-delay:.8s"/>
+            </svg>
+          </figure>
+
+          <p data-reveal="up">Email: <a href="mailto:holycityprintingbandung@gmail.com">holycityprintingbandung@gmail.com</a></p>
+          <p data-reveal="up" style="--reveal-delay:120ms">Location: Remote‑friendly, working across timezones.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2025 Reza Respati Pramaditha</span>
+      <span>Minimal editorial theme</span>
+    </div>
+  </footer>
+
+  <!-- Entry -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
